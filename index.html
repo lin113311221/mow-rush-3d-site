@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mow Rush 3D - Official Support &amp; Privacy</title>
-  <meta name="description" content="Official support and privacy policy pages for Mow Rush 3D by Shanghai Dream Bridge Technology Co., Ltd.">
+  <meta name="description" content="Official v1.1.0 support, gameplay overview, Google AdMob, ATT, UMP privacy disclosures, and Garage Pack details for Mow Rush 3D by Shanghai Dream Bridge Technology Co., Ltd.">
   <style>
     :root {
-      --sky-top: #e8f5ff;
-      --sky-mid: #f4faff;
+      --sky-top: #e8f3ff;
       --surface: #ffffff;
       --ink: #102a3c;
       --muted: #4b6578;
-      --emerald: #10b981;
-      --emerald-dark: #059669;
       --sky-accent: #0284c7;
-      --border: #d6e8f5;
+      --sky-dark: #0369a1;
+      --sky-soft: #e0f2fe;
+      --sky-tint: #f0f7ff;
+      --sky-border: #bae6fd;
+      --border: #d6e4f2;
       --shadow: 0 18px 45px rgba(16, 42, 60, 0.08);
     }
     * { box-sizing: border-box; }
@@ -26,20 +27,45 @@
       background:
         repeating-linear-gradient(
           -45deg,
-          rgba(16, 185, 129, 0.03) 0px,
-          rgba(16, 185, 129, 0.03) 28px,
+          rgba(2, 132, 199, 0.03) 0px,
+          rgba(2, 132, 199, 0.03) 28px,
           rgba(255, 255, 255, 0) 28px,
           rgba(255, 255, 255, 0) 56px
         ),
-        linear-gradient(180deg, var(--sky-top) 0%, var(--sky-mid) 46%, #eefaf4 100%);
+        linear-gradient(180deg, var(--sky-top) 0%, #f5f9ff 55%, #eef2f7 100%);
       min-height: 100vh;
-      line-height: 1.6;
+      line-height: 1.65;
     }
     .wrap {
       max-width: 820px;
       margin: 0 auto;
-      padding: 40px 20px 56px;
+      padding: 28px 20px 56px;
     }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .nav {
+      display: flex;
+      gap: 14px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .nav a {
+      color: var(--sky-accent);
+      text-decoration: none;
+    }
+    .nav a:hover { text-decoration: underline; }
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -50,13 +76,14 @@
     }
     .badge {
       display: inline-block;
-      padding: 6px 14px;
+      padding: 5px 14px;
       border-radius: 999px;
-      background: #e6f9f1;
-      color: var(--emerald-dark);
-      font-size: 13px;
+      background: var(--sky-soft);
+      color: var(--sky-dark);
+      font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.02em;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
       margin-bottom: 16px;
     }
     h1 {
@@ -68,7 +95,7 @@
     }
     .subtitle {
       margin: 0 auto 24px;
-      max-width: 560px;
+      max-width: 600px;
       font-size: 17px;
       color: var(--muted);
     }
@@ -80,9 +107,9 @@
       margin-bottom: 28px;
     }
     .pill {
-      background: #f0f9ff;
-      border: 1px solid #cce7fa;
-      color: #0369a1;
+      background: var(--sky-tint);
+      border: 1px solid var(--sky-border);
+      color: var(--sky-dark);
       font-size: 13px;
       font-weight: 600;
       padding: 6px 12px;
@@ -128,15 +155,64 @@
     }
     .btn:hover { transform: translateY(-1px); }
     .btn-primary {
-      background: var(--emerald);
+      background: var(--sky-accent);
       color: #ffffff;
     }
-    .btn-primary:hover { background: var(--emerald-dark); }
+    .btn-primary:hover { background: var(--sky-dark); }
     .btn-secondary {
-      background: #e0f2fe;
-      color: #0369a1;
+      background: var(--sky-soft);
+      color: var(--sky-dark);
     }
-    .btn-secondary:hover { background: #bae6fd; }
+    .btn-secondary:hover { background: var(--sky-border); }
+    .highlights {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+      text-align: left;
+    }
+    .highlights h2 {
+      margin: 0 0 16px;
+      font-size: 19px;
+      color: var(--ink);
+      border-bottom: 1px solid #e6eef7;
+      padding-bottom: 8px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+    .feature {
+      background: #f7f9fc;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .feature h3 {
+      margin: 0 0 6px;
+      font-size: 15px;
+      color: #0c4a6e;
+    }
+    .feature p {
+      margin: 0;
+      font-size: 14px;
+      color: #264053;
+    }
+    .feature a {
+      color: var(--sky-accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .feature a:hover { text-decoration: underline; }
+    code {
+      background: #f0f5fa;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
     footer {
       margin-top: 28px;
       text-align: center;
@@ -149,58 +225,115 @@
     }
     footer a:hover { text-decoration: underline; }
     @media (max-width: 560px) {
-      .wrap { padding: 20px 14px 40px; }
+      .wrap { padding: 18px 14px 40px; }
       .hero { padding: 28px 20px; border-radius: 20px; }
+      .highlights { padding: 24px 18px; border-radius: 20px; }
     }
   </style>
 </head>
 <body>
-  <main class="wrap">
-    <section class="hero">
-      <div class="badge">Official App Store Resources</div>
-      <h1>Mow Rush 3D</h1>
-      <p class="subtitle">
-        A sunny, offline single-player 3D lawn mowing game for iPhone and iPad.
-        No accounts, no ads, and no personal data collection.
-      </p>
-      <div class="pills">
-        <span class="pill">Offline Single-Player</span>
-        <span class="pill">Data Not Collected</span>
-        <span class="pill">iOS Core Haptics</span>
-        <span class="pill">Ages 4+</span>
-      </div>
-      <div class="grid">
-        <article class="card">
-          <div>
-            <h2>Privacy Policy</h2>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="index.html">Mow Rush 3D</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge">Official App Store Resources &middot; v1.1.0</div>
+        <h1>Mow Rush 3D</h1>
+        <p class="subtitle">
+          A sunny single-player 3D lawn mowing game for iPhone and iPad.
+          No account or login required, local on-device saves, optional rewarded videos,
+          and transparent privacy controls powered by Google AdMob, ATT, and Google UMP.
+        </p>
+        <div class="pills">
+          <span class="pill">Version 1.1.0</span>
+          <span class="pill">Optional Rewarded Videos</span>
+          <span class="pill">iOS Core Haptics</span>
+          <span class="pill">Ages 4+</span>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <div>
+              <h2>Privacy Policy</h2>
+              <p>
+                Review how Mow Rush 3D handles local save storage, Google AdMob
+                (Google Mobile Ads SDK), App Tracking Transparency (ATT), Google UMP
+                Privacy Options, and permanent pop-up ad removal packs.
+              </p>
+            </div>
+            <a class="btn btn-primary" href="privacy.html">Read Privacy Policy</a>
+          </article>
+          <article class="card">
+            <div>
+              <h2>Support &amp; FAQ</h2>
+              <p>
+                Get answers on v1.1.0 features, optional rewarded bonuses, interstitial
+                rules, the 10/50 reward milestone, Garage Packs (2.99 USD / 4.99 USD),
+                Core Haptics, and direct email support.
+              </p>
+            </div>
+            <a class="btn btn-secondary" href="support.html">Open Support Page</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="highlights" aria-label="What is new in version 1.1.0">
+        <h2>Version 1.1.0 Overview</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <h3>Optional Rewarded Video Bonuses</h3>
             <p>
-              Learn how Mow Rush 3D keeps your play completely private with zero
-              data collection, zero tracking, and local-only save storage.
+              Choose to watch short videos for 3x Stage Clear rewards (including upgrading
+              2x pack bonuses to 3x), extra 90-second test drives for Z4, X8, and V12 (first
+              trial is free), and daily Garage coin supply (+600 coins, up to 3 per UTC day).
             </p>
           </div>
-          <a class="btn btn-primary" href="privacy.html">Read Privacy Policy</a>
-        </article>
-        <article class="card">
-          <div>
-            <h2>Support &amp; FAQ</h2>
+          <div class="feature">
+            <h3>Light Interstitial Ad Rules</h3>
             <p>
-              Find quick answers for offline play, local progress, Core Haptics,
-              version 1.0.0 details, and direct email support.
+              Interstitial ads only begin from Yard 4 with a minimum 2-yard gap and a
+              90-second cooldown. They are skipped whenever a rewarded video was watched in
+              that lawn, and silently skipped if not cached.
             </p>
           </div>
-          <a class="btn btn-secondary" href="support.html">Open Support Page</a>
-        </article>
-      </div>
-    </section>
+          <div class="feature">
+            <h3>Garage Packs &amp; 10/50 Milestone</h3>
+            <p>
+              The Deluxe Garage Pack (2.99 USD) and Ultimate Fleet Pack (4.99 USD)
+              permanently remove pop-up interstitial ads, including for existing owners.
+              Watching 10 rewarded videos in a UTC day unlocks ad-free play for the rest of
+              that UTC day, and 50 in a UTC week (Monday&ndash;Sunday) unlocks permanent
+              ad-free play.
+            </p>
+          </div>
+          <div class="feature">
+            <h3>Privacy Controls &amp; SDK Disclosures</h3>
+            <p>
+              Mow Rush 3D integrates Google AdMob (Google Mobile Ads SDK) with Apple ATT
+              and Google UMP consent management. Open <code>Settings &gt; Privacy Policy</code>
+              or <code>Settings &gt; Privacy Options</code> anytime, or read our
+              <a href="privacy.html">Privacy Policy</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer>
       <p>
-        <strong>Mow Rush 3D</strong> &middot; Bundle ID: <code>com.mowrush.game</code> &middot; Version 1.0.0<br>
+        <strong>Mow Rush 3D</strong> &middot; Bundle ID: <code>com.mowrush.game</code> &middot; Version 1.1.0<br>
         &copy; 2026 Shanghai Dream Bridge Technology Co., Ltd. &middot;
         <a href="privacy.html">Privacy Policy</a> &middot;
-        <a href="support.html">Support</a>
+        <a href="support.html">Support</a> &middot;
+        <a href="mailto:202511672@qq.com">202511672@qq.com</a>
       </p>
     </footer>
-  </main>
+  </div>
 </body>
 </html>

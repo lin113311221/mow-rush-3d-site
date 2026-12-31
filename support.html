@@ -4,18 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Support - Mow Rush 3D</title>
-  <meta name="description" content="Customer support and troubleshooting FAQ for Mow Rush 3D by Shanghai Dream Bridge Technology Co., Ltd.">
+  <meta name="description" content="Customer support, v1.1.0 FAQ, Google AdMob, ATT, UMP privacy controls, and Garage Pack details for Mow Rush 3D by Shanghai Dream Bridge Technology Co., Ltd.">
   <style>
     :root {
-      --sky-top: #e8f5ff;
+      --sky-top: #e8f3ff;
       --surface: #ffffff;
       --ink: #102a3c;
       --muted: #4b6578;
-      --emerald: #10b981;
-      --emerald-dark: #059669;
       --sky-accent: #0284c7;
-      --sky-bg: #f0f9ff;
-      --border: #d6e8f5;
+      --sky-dark: #0369a1;
+      --sky-soft: #e0f2fe;
+      --sky-tint: #f0f7ff;
+      --sky-border: #bae6fd;
+      --border: #d6e4f2;
       --shadow: 0 18px 45px rgba(16, 42, 60, 0.08);
     }
     * { box-sizing: border-box; }
@@ -23,7 +24,7 @@
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--ink);
-      background: linear-gradient(180deg, var(--sky-top) 0%, #f5fbff 55%, #eefaf4 100%);
+      background: linear-gradient(180deg, var(--sky-top) 0%, #f5f9ff 55%, #eef2f7 100%);
       min-height: 100vh;
       line-height: 1.65;
     }
@@ -68,8 +69,8 @@
       display: inline-block;
       padding: 5px 12px;
       border-radius: 999px;
-      background: #e0f2fe;
-      color: #0369a1;
+      background: var(--sky-soft);
+      color: var(--sky-dark);
       font-size: 12px;
       font-weight: 700;
       letter-spacing: 0.03em;
@@ -88,8 +89,8 @@
       font-size: 14px;
     }
     .contact-box {
-      background: var(--sky-bg);
-      border: 1px solid #bae6fd;
+      background: var(--sky-tint);
+      border: 1px solid var(--sky-border);
       border-radius: 16px;
       padding: 20px 22px;
       margin-bottom: 28px;
@@ -103,7 +104,7 @@
     }
     .contact-box p {
       margin: 0 0 12px;
-      color: #1e3a52;
+      color: #264053;
       font-size: 15px;
     }
     .btn {
@@ -113,16 +114,24 @@
       font-size: 14px;
       padding: 10px 16px;
       border-radius: 10px;
-      background: var(--emerald);
+      background: var(--sky-accent);
       color: #ffffff;
     }
-    .btn:hover { background: var(--emerald-dark); }
+    .btn:hover { background: var(--sky-dark); }
     h2 {
       margin: 26px 0 10px;
       font-size: 19px;
       color: var(--ink);
-      border-bottom: 1px solid #e6f0f7;
+      border-bottom: 1px solid #e6eef7;
       padding-bottom: 6px;
+    }
+    p, li {
+      color: #264053;
+      font-size: 15px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 0;
     }
     .faq-item {
       padding: 14px 0;
@@ -142,7 +151,7 @@
     }
     a { color: var(--sky-accent); }
     code {
-      background: #f0f6fa;
+      background: #f0f5fa;
       padding: 2px 6px;
       border-radius: 6px;
       font-size: 13px;
@@ -174,7 +183,7 @@
       <div class="badge">Customer Support</div>
       <h1>Mow Rush 3D Support</h1>
       <p class="meta">
-        Version: <strong>1.0.0</strong> &middot; Platform: <strong>iPhone &amp; iPad</strong> &middot;
+        Version: <strong>1.1.0</strong> &middot; Platform: <strong>iPhone &amp; iPad</strong> &middot;
         Bundle ID: <code>com.mowrush.game</code><br>
         Developer: <strong>Shanghai Dream Bridge Technology Co., Ltd.</strong>
       </p>
@@ -187,23 +196,70 @@
           We typically reply within 1&ndash;2 business days. Please include your device model,
           iOS/iPadOS version, and a short description of what happened.
         </p>
-        <a class="btn" href="mailto:202511672@qq.com?subject=Mow%20Rush%203D%20Support%20(v1.0.0)">Email Support</a>
+        <a class="btn" href="mailto:202511672@qq.com?subject=Mow%20Rush%203D%20Support%20(v1.1.0)">Email Support</a>
       </div>
 
       <h2>App Overview</h2>
       <p>
-        Mow Rush 3D is a relaxing, offline single-player 3D lawn mowing game. Drive industrial
-        mowers across sunny yards, upgrade your fleet in the garage, and enjoy responsive tactile
-        feedback powered locally by iOS Core Haptics.
+        Mow Rush 3D is a relaxing single-player 3D lawn mowing game with no account or login
+        required. Drive four industrial mowers across sunny yards, upgrade your fleet in the
+        360-degree garage, enjoy tactile feedback powered locally by iOS Core Haptics, and
+        optionally boost your rewards with rewarded videos. Starting in version 1.1.0, the app
+        integrates <strong>Google AdMob</strong> (Google Mobile Ads SDK) with Apple
+        <strong>ATT</strong> and <strong>Google UMP</strong> privacy controls.
       </p>
 
-      <h2>Troubleshooting FAQ</h2>
+      <h2>Troubleshooting &amp; FAQ</h2>
 
       <div class="faq-item">
-        <div class="faq-q">Does Mow Rush 3D require an internet connection?</div>
+        <div class="faq-q">Does Mow Rush 3D require an account or internet connection?</div>
         <p class="faq-a">
-          No. Mow Rush 3D is 100% offline single-player. No account, login, or active network
-          connection is required to play.
+          No account, login, or developer server is required. Core mowing gameplay and local
+          saves work on your device. An internet connection is only used for optional rewarded
+          video bonuses, light interstitial ad loading, App Store purchases or restores, and
+          regional privacy consent updates.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do optional rewarded video bonuses work in v1.1.0?</div>
+        <div class="faq-a">
+          Rewarded videos are always optional and user-initiated:
+          <ul>
+            <li><strong>Stage Clear 3x Rewards:</strong> Watch a video on the Stage Clear screen to triple coins and clovers (including upgrading existing 2x pack bonuses to 3x).</li>
+            <li><strong>90-Second Test Drives:</strong> Your first trial drive of Z4, X8, or V12 is free; watch a rewarded video for extra 90-second test drives.</li>
+            <li><strong>Daily Garage Coin Supply:</strong> Claim +600 coins per video in the Garage, up to 3 times per UTC day (resets at 00:00 UTC).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">When do interstitial ads appear?</div>
+        <p class="faq-a">
+          Light interstitial ads never appear on Yards 1&ndash;3. Starting from Yard 4, an
+          interstitial may appear between lawns with a minimum 2-yard gap and a 90-second
+          cooldown. It is automatically skipped if you watched a rewarded video in that lawn,
+          and silently skipped if no ad is cached.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How can I remove pop-up interstitial ads permanently?</div>
+        <div class="faq-a">
+          There are two ways to remove pop-up ads forever:
+          <ul>
+            <li><strong>Garage Packs (Non-Consumable In-App Purchases):</strong> Either the <strong>Deluxe Garage Pack (2.99 USD)</strong> or the <strong>Ultimate Fleet Pack (4.99 USD)</strong> permanently removes pop-up interstitial ads, including for existing owners. Both include a permanent non-stacking 2x Coins &amp; Clovers multiplier and bonus unlocks/coins. Optional rewarded video bonuses remain available after purchase.</li>
+            <li><strong>10/50 Reward Milestone:</strong> Watch 10 rewarded videos in a UTC day to go ad-free for the rest of that UTC day. Watch 50 rewarded videos within a UTC week (Monday&ndash;Sunday) to unlock permanent ad-free play and claim rewarded bonuses directly.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I restore previous purchases?</div>
+        <p class="faq-a">
+          Open the Garage and tap <strong>Restore Purchases</strong> at the bottom of the
+          screen. StoreKit 2 restores any previously owned Deluxe Garage Pack or Ultimate Fleet
+          Pack and their permanent pop-up ad removal without duplicating one-time coin bonuses.
         </p>
       </div>
 
@@ -212,15 +268,30 @@
         <p class="faq-a">
           All progress, upgrades, and unlocked mowers are saved strictly locally on your device.
           Because we do not use cloud accounts or remote servers, deleting or reinstalling the app
-          may reset your local save data.
+          may reset your local save data. Owned Garage Packs can be restored anytime via
+          <strong>Restore Purchases</strong>.
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I manage Google AdMob, ATT, and privacy settings?</div>
+        <p class="faq-a">
+          Mow Rush 3D uses <strong>Google AdMob</strong> (Google Mobile Ads SDK), Apple's
+          <strong>App Tracking Transparency (ATT)</strong> prompt, and
+          <strong>Google UMP</strong> (User Messaging Platform) where required by regional law.
+          You can turn off tracking anytime in iOS <code>Settings &gt; Privacy &amp; Security &gt; Tracking</code>.
+          Inside the game, open <code>Settings &gt; Privacy Policy</code> to view our
+          <a href="privacy.html">Privacy Policy</a>, or <code>Settings &gt; Privacy Options</code>
+          (when applicable in your region) to update or withdraw your consent choices.
         </p>
       </div>
 
       <div class="faq-item">
         <div class="faq-q">How do I enable or disable haptic vibrations?</div>
         <p class="faq-a">
-          Mow Rush 3D uses Apple Core Haptics locally on supported iPhone models. You can manage
-          haptic feedback in iOS <strong>Settings &rarr; Sounds &amp; Haptics &rarr; System Haptics</strong>.
+          Mow Rush 3D uses Apple Core Haptics locally on supported iPhone models. You can toggle
+          Haptics and SFX independently in the in-game Settings menu, or manage system feedback
+          in iOS <strong>Settings &rarr; Sounds &amp; Haptics &rarr; System Haptics</strong>.
           Devices without a Taptic Engine (including iPad models) play normally without haptics.
         </p>
       </div>
@@ -235,17 +306,9 @@
       </div>
 
       <div class="faq-item">
-        <div class="faq-q">Does Mow Rush 3D collect personal data or show ads?</div>
-        <p class="faq-a">
-          No. Mow Rush 3D has no ads, no analytics SDKs, and no tracking. For full details, please
-          read our <a href="privacy.html">Privacy Policy</a>.
-        </p>
-      </div>
-
-      <div class="faq-item">
         <div class="faq-q">Current Version Information</div>
         <p class="faq-a">
-          Current release: <strong>Mow Rush 3D v1.0.0</strong> (Bundle ID: <code>com.mowrush.game</code>).
+          Current release: <strong>Mow Rush 3D v1.1.0</strong> (Bundle ID: <code>com.mowrush.game</code>).
           If you contact support about an issue, sharing this version helps us resolve it faster.
         </p>
       </div>
